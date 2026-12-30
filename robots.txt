@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erickcc0.github.io/sashindo/sitemap.xml
